@@ -1,0 +1,44 @@
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Dependencies
+node_modules/
+vendor/
+
+# Composer
+composer.lock
+
+# Build
+/dist/
+/build/
+*.map
+
+# Logs
+*.log
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Database exports
+*.sql
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Test and tooling artifacts
+.phpunit.result.cache
+test-results/
+
+# project-continuity:start
+# Local drafts are never project history.
+.ai/*.draft.md
+# project-continuity:end
+.phpunit.result.cache

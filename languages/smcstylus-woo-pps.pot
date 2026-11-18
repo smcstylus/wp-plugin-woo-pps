@@ -1,0 +1,360 @@
+# Copyright (C) 2026 Mihai Calin Simion
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SMCstylus Woo Product Page Status 1.3.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/smcstylus-woo-pps\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-22T10:34:42+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: smcstylus-woo-pps\n"
+
+#. Plugin Name of the plugin
+#: smcstylus-woo-pps.php
+msgid "SMCstylus Woo Product Page Status"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: smcstylus-woo-pps.php
+msgid "https://github.com/smcstylus/wp-plugin-woo-pps"
+msgstr ""
+
+#. Description of the plugin
+#: smcstylus-woo-pps.php
+msgid "Product page status management for WooCommerce, with advanced deactivation options (hidden, private), status filters and bulk actions. WPML aware."
+msgstr ""
+
+#. Author of the plugin
+#: smcstylus-woo-pps.php
+msgid "Mihai Calin Simion"
+msgstr ""
+
+#. Author URI of the plugin
+#: smcstylus-woo-pps.php
+msgid "https://smcstylus.com"
+msgstr ""
+
+#: includes/class-bulk-actions.php:57
+#: includes/class-product-metabox.php:60
+msgid "Activate (Published)"
+msgstr ""
+
+#: includes/class-bulk-actions.php:58
+#: includes/class-product-metabox.php:61
+msgid "Deactivate"
+msgstr ""
+
+#: includes/class-bulk-actions.php:59
+#: includes/class-product-metabox.php:62
+msgid "Deactivate (Hidden)"
+msgstr ""
+
+#: includes/class-bulk-actions.php:60
+#: includes/class-product-metabox.php:63
+msgid "Deactivate (Private)"
+msgstr ""
+
+#: includes/class-bulk-actions.php:139
+msgid "Products activated."
+msgstr ""
+
+#: includes/class-bulk-actions.php:140
+msgid "Products deactivated."
+msgstr ""
+
+#: includes/class-bulk-actions.php:141
+msgid "Products deactivated (hidden)."
+msgstr ""
+
+#: includes/class-bulk-actions.php:142
+msgid "Products deactivated (private)."
+msgstr ""
+
+#. translators: %s: number of products, in bold
+#: includes/class-bulk-actions.php:157
+#, php-format
+msgid "%s product changed."
+msgid_plural "%s products changed."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-filter-bar.php:65
+#: includes/class-filter-bar.php:114
+msgid "Deactivated"
+msgstr ""
+
+#: includes/class-filter-bar.php:69
+#: includes/class-filter-bar.php:115
+msgid "Deactivated (Hidden)"
+msgstr ""
+
+#: includes/class-filter-bar.php:73
+#: includes/class-filter-bar.php:116
+msgid "Deactivated (Private)"
+msgstr ""
+
+#: includes/class-product-metabox.php:64
+msgid "Draft"
+msgstr ""
+
+#: includes/class-product-metabox.php:65
+msgid "Pending Review"
+msgstr ""
+
+#: includes/class-product-metabox.php:75
+msgid "SMCstylus Product Status"
+msgstr ""
+
+#. translators: %s: current post status label
+#. translators: %s: current post status slug
+#: includes/class-product-metabox.php:106
+#: includes/class-product-metabox.php:108
+#, php-format
+msgid "Keep current: %s"
+msgstr ""
+
+#: includes/class-product-metabox.php:114
+msgid "Shop and search results"
+msgstr ""
+
+#: includes/class-product-metabox.php:115
+msgid "Shop only"
+msgstr ""
+
+#: includes/class-product-metabox.php:116
+msgid "Search results only"
+msgstr ""
+
+#: includes/class-product-metabox.php:117
+msgid "Hidden (Not in shop, searchable via URL)"
+msgstr ""
+
+#: includes/class-product-metabox.php:118
+msgid "Private (Logged-in users only)"
+msgstr ""
+
+#: includes/class-product-metabox.php:125
+msgid "Product Status:"
+msgstr ""
+
+#: includes/class-product-metabox.php:143
+msgid "Current Catalog Visibility:"
+msgstr ""
+
+#: includes/class-product-metabox.php:150
+msgid "Status Guide:"
+msgstr ""
+
+#: includes/class-product-metabox.php:152
+msgid "Activate:"
+msgstr ""
+
+#: includes/class-product-metabox.php:152
+msgid "Visible in shop and search"
+msgstr ""
+
+#: includes/class-product-metabox.php:153
+msgid "Deactivate:"
+msgstr ""
+
+#: includes/class-product-metabox.php:153
+msgid "Not visible, like draft"
+msgstr ""
+
+#: includes/class-product-metabox.php:154
+msgid "Hidden:"
+msgstr ""
+
+#: includes/class-product-metabox.php:154
+msgid "URL accessible, not in listings"
+msgstr ""
+
+#: includes/class-product-metabox.php:155
+msgid "Private:"
+msgstr ""
+
+#: includes/class-product-metabox.php:155
+msgid "Only logged-in users can access"
+msgstr ""
+
+#: includes/class-register-statuses.php:60
+msgctxt "Product status"
+msgid "Deactivated"
+msgstr ""
+
+#. translators: %s: number of products in this status
+#: includes/class-register-statuses.php:62
+#, php-format
+msgid "Deactivated <span class=\"count\">(%s)</span>"
+msgid_plural "Deactivated <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-register-statuses.php:71
+msgctxt "Product status"
+msgid "Deactivated (Hidden)"
+msgstr ""
+
+#. translators: %s: number of products in this status
+#: includes/class-register-statuses.php:73
+#, php-format
+msgid "Deactivated (Hidden) <span class=\"count\">(%s)</span>"
+msgid_plural "Deactivated (Hidden) <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-register-statuses.php:88
+msgctxt "Product status"
+msgid "Deactivated (Private)"
+msgstr ""
+
+#. translators: %s: number of products in this status
+#: includes/class-register-statuses.php:90
+#, php-format
+msgid "Deactivated (Private) <span class=\"count\">(%s)</span>"
+msgid_plural "Deactivated (Private) <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: product ID, 2: product title
+#: includes/class-repair.php:162
+#, php-format
+msgid "#%1$d \"%2$s\" — ERROR: Could not load WC product"
+msgstr ""
+
+#. translators: 1: product ID, 2: product title, 3: catalog visibility
+#: includes/class-repair.php:182
+#, php-format
+msgid "#%1$d \"%2$s\" — OK (already %3$s)"
+msgstr ""
+
+#. translators: 1: product ID, 2: title, 3: old visibility, 4: new visibility, 5: status, 6: note about the cleaned meta
+#: includes/class-repair.php:197
+#, php-format
+msgid "#%1$d \"%2$s\" — FIXED: %3$s → %4$s (status: %5$s)%6$s"
+msgstr ""
+
+#: includes/class-repair.php:203
+msgid " [cleaned old _visibility meta]"
+msgstr ""
+
+#: includes/class-repair.php:216
+msgid "SMCstylus PPS Repair"
+msgstr ""
+
+#: includes/class-repair.php:217
+msgid "PPS Repair Tool"
+msgstr ""
+
+#: includes/class-repair.php:258
+msgid "SMCstylus PPS — Repair Tool"
+msgstr ""
+
+#: includes/class-repair.php:261
+msgid "Current Status"
+msgstr ""
+
+#: includes/class-repair.php:266
+msgid "Status"
+msgstr ""
+
+#: includes/class-repair.php:267
+msgid "Products"
+msgstr ""
+
+#: includes/class-repair.php:278
+msgid "Total custom statuses"
+msgstr ""
+
+#: includes/class-repair.php:287
+msgid "Warning:"
+msgstr ""
+
+#. translators: %d: number of products
+#: includes/class-repair.php:292
+#, php-format
+msgid "%d products still have the old deprecated _visibility meta key. The repair tool will clean this up."
+msgstr ""
+
+#: includes/class-repair.php:303
+msgid "Repair Tool"
+msgstr ""
+
+#: includes/class-repair.php:305
+msgid "This tool will:"
+msgstr ""
+
+#: includes/class-repair.php:307
+msgid "Find all products with custom deactivate statuses"
+msgstr ""
+
+#: includes/class-repair.php:308
+msgid "Fix catalog visibility using WooCommerce API (not deprecated meta)"
+msgstr ""
+
+#: includes/class-repair.php:309
+msgid "Clean up old _visibility post meta entries"
+msgstr ""
+
+#: includes/class-repair.php:310
+msgid "Show a detailed report of what was changed"
+msgstr ""
+
+#: includes/class-repair.php:314
+msgid "Note:"
+msgstr ""
+
+#: includes/class-repair.php:315
+msgid "This tool runs automatically once when you update the plugin. Use this page only if you need to re-run it manually."
+msgstr ""
+
+#: includes/class-repair.php:320
+msgid "Run repair on all products with custom statuses?"
+msgstr ""
+
+#. translators: %d: number of products
+#: includes/class-repair.php:325
+#, php-format
+msgid "Repair %d Products"
+msgstr ""
+
+#: includes/class-repair.php:334
+msgid "No products with custom statuses found. Nothing to repair."
+msgstr ""
+
+#: includes/class-repair.php:348
+msgid "You do not have permission to run this action."
+msgstr ""
+
+#: includes/class-repair.php:398
+msgid "SMCstylus PPS Repair:"
+msgstr ""
+
+#. translators: 1: products found, 2: fixed, 3: already correct, 4: errors
+#: includes/class-repair.php:403
+#, php-format
+msgid "%1$d products found — %2$d fixed, %3$d already OK, %4$d errors."
+msgstr ""
+
+#: includes/class-repair.php:415
+msgid "Show details"
+msgstr ""
+
+#: includes/class-wpml-compatibility.php:232
+msgid "WPML:"
+msgstr ""
+
+#. translators: %d: number of language versions of the product
+#: includes/class-wpml-compatibility.php:237
+#, php-format
+msgid "This product has %d language versions. Status changes will sync to all translations."
+msgstr ""
+
+#: smcstylus-woo-pps.php:111
+msgid "SMCstylus Woo Product Page Status requires WooCommerce to be installed and activated."
+msgstr ""

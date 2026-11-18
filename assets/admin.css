@@ -1,0 +1,178 @@
+/**
+ * SMCstylus Woo Product Page Status – admin styles for the product status screens.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   GPL-2.0-or-later, see the LICENSE file
+ * @link      https://github.com/smcstylus/wp-plugin-woo-pps
+ */
+
+/* Product Status Metabox */
+.smcstylus-product-status-box {
+	margin-top: 10px;
+}
+
+.smcstylus-product-status-box .status-section {
+	margin-bottom: 10px;
+}
+
+.smcstylus-product-status-box label {
+	display: block;
+	margin-bottom: 5px;
+	font-weight: 600;
+}
+
+.smcstylus-product-status-box select {
+	width: 100%;
+	padding: 8px;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	font-size: 14px;
+}
+
+.smcstylus-product-status-box select:focus {
+	outline: none;
+	border-color: #2271b1;
+	box-shadow: 0 0 0 3px rgba(34, 113, 177, 0.1);
+}
+
+/* Visibility Info Box */
+.smcstylus-product-status-box .visibility-info {
+	margin-top: 15px;
+	padding: 10px;
+	background: #f5f5f5;
+	border-radius: 3px;
+	border-left: 3px solid #2271b1;
+}
+
+.smcstylus-product-status-box .visibility-info p {
+	margin: 5px 0;
+	font-size: 13px;
+}
+
+.smcstylus-product-status-box .visibility-info p strong {
+	display: block;
+	margin-bottom: 8px;
+	color: #333;
+}
+
+.smcstylus-product-status-box .visibility-info p:not(:first-child) {
+	color: #666;
+}
+
+/* Status Guide Box */
+.smcstylus-product-status-box .status-guide {
+	margin-top: 15px;
+	padding: 10px;
+	background: #e7f3ff;
+	border-left: 4px solid #2271b1;
+	border-radius: 3px;
+	font-size: 12px;
+}
+
+.smcstylus-product-status-box .status-guide p {
+	margin: 5px 0;
+}
+
+.smcstylus-product-status-box .status-guide p strong {
+	color: #2271b1;
+}
+
+.smcstylus-product-status-box .status-guide ul {
+	margin: 5px 0;
+	padding-left: 20px;
+}
+
+.smcstylus-product-status-box .status-guide li {
+	margin: 5px 0;
+	line-height: 1.5;
+}
+
+/* Filter Bar Enhancements */
+.subsubsub a.current {
+	font-weight: 600;
+	color: #2271b1;
+}
+
+.subsubsub a {
+	transition: color 0.2s ease;
+}
+
+.subsubsub a:hover {
+	color: #2271b1;
+}
+
+/* Bulk Action Dropdown */
+.bulkactions select {
+	padding: 8px;
+	border: 1px solid #ddd;
+	border-radius: 3px;
+}
+
+.bulkactions input[type="submit"] {
+	padding: 8px 16px;
+	background: #2271b1;
+	color: #fff;
+	border: none;
+	border-radius: 3px;
+	cursor: pointer;
+	transition: background 0.2s ease;
+}
+
+.bulkactions input[type="submit"]:hover {
+	background: #1a5a96;
+}
+
+/* Admin Notice Styling */
+.notice.notice-success {
+	border-left: 4px solid #46b450;
+}
+
+.notice.notice-success p {
+	margin: 10px 0;
+}
+
+.notice.notice-error {
+	border-left: 4px solid #dc3545;
+}
+
+/* WPML Compatibility Styling */
+.smcstylus-wpml-notice {
+	background-color: #e7f3ff;
+	border-left: 4px solid #2271b1;
+	border-radius: 3px;
+	padding: 12px;
+	margin: 15px 0;
+}
+
+.smcstylus-wpml-notice p {
+	margin: 0;
+	font-size: 14px;
+	line-height: 1.6;
+	color: #333;
+}
+
+.smcstylus-wpml-notice p strong {
+	color: #2271b1;
+	font-weight: 600;
+}
+
+.smcstylus-wpml-notice small {
+	color: #666;
+	font-size: 12px;
+	line-height: 1.5;
+}
+
+/* WPML Language Indicator in Metabox */
+#smcstylus_product_status .wpml-language-notice {
+	background: #fff9e6;
+	border: 1px solid #ffb81c;
+	border-radius: 3px;
+	padding: 10px;
+	margin-bottom: 10px;
+	font-size: 12px;
+}
+
+#smcstylus_product_status .wpml-language-notice strong {
+	color: #ffb81c;
+}
