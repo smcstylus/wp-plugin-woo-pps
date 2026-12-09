@@ -1,8 +1,8 @@
-# Copyright (C) 2026 Mihai Calin Simion
+# Copyright (C) 2026 Mihai-Călin SIMION
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: SMCstylus Woo Product Page Status 1.3.2\n"
+"Project-Id-Version: SMCstylus Woo Product Page Status 1.3.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/smcstylus-woo-pps\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -31,12 +31,12 @@ msgstr ""
 
 #. Author of the plugin
 #: smcstylus-woo-pps.php
-msgid "Mihai Calin Simion"
+msgid "Mihai-Călin SIMION"
 msgstr ""
 
 #. Author URI of the plugin
 #: smcstylus-woo-pps.php
-msgid "https://smcstylus.com"
+msgid "https://www.smcstylus.com"
 msgstr ""
 
 #: includes/class-bulk-actions.php:57

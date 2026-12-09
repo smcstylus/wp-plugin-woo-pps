@@ -4,7 +4,7 @@ Tags: woocommerce, product status, bulk actions, wpml, catalog visibility
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.3.2
+Stable tag: 1.3.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Requires Plugins: woocommerce
@@ -42,6 +42,9 @@ WooCommerce is required.
 They keep the stored status, but WordPress no longer knows it. Set them back to Published first (Activate (Published) bulk action).
 
 == Changelog ==
+
+= 1.3.3 =
+* Changed: author identity and contact details (name Mihai-Călin SIMION, smcstylus@gmail.com, www.smcstylus.com); single author. No change in behaviour.
 
 = 1.3.2 =
 * Licence changed from MIT to GPLv2 or later, the licence of WordPress. No change in behaviour.

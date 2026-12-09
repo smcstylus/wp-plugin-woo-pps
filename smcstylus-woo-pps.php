@@ -3,13 +3,13 @@
  * Plugin Name:       SMCstylus Woo Product Page Status
  * Plugin URI:        https://github.com/smcstylus/wp-plugin-woo-pps
  * Description:       Product page status management for WooCommerce, with advanced deactivation options (hidden, private), status filters and bulk actions. WPML aware.
- * Version:           1.3.2
+ * Version:           1.3.3
  * Requires at least: 6.0
  * Tested up to:      7.1
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
- * Author:            Mihai Calin Simion
- * Author URI:        https://smcstylus.com
+ * Author:            Mihai-Călin SIMION
+ * Author URI:        https://www.smcstylus.com
  * License:           GPLv2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       smcstylus-woo-pps
@@ -18,8 +18,8 @@
  * SMCstylus Woo Product Page Status – plugin entry point.
  *
  * @package SMCSTYLUS_Woo_PPS
- * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
- * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @author    Mihai-Călin SIMION <smcstylus@gmail.com> | https://www.smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai-Călin SIMION
  * @license   GPL-2.0-or-later, see the LICENSE file
  * @link      https://github.com/smcstylus/wp-plugin-woo-pps
  */
@@ -30,7 +30,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // Define plugin constants
-define( 'SMCSTYLUS_WOO_PPS_VERSION', '1.3.2' );
+define( 'SMCSTYLUS_WOO_PPS_VERSION', '1.3.3' );
 define( 'SMCSTYLUS_WOO_PPS_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'SMCSTYLUS_WOO_PPS_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'SMCSTYLUS_WOO_PPS_PLUGIN_FILE', __FILE__ );
